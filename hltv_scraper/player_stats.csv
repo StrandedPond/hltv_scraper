@@ -32780,3 +32780,623 @@ PGL Major Singapore 2026,2026-12-02 13:00,Ancient,Ninjas in Pyjamas,sjuush,2 : 3
 PGL Major Singapore 2026,2026-12-02 13:00,Ancient,Ninjas in Pyjamas,xKacpersky,5 : 4,5,0.792,0,14,8,8,16,81.4,-3.00%,0.91
 PGL Major Singapore 2026,2026-12-02 13:00,Ancient,Ninjas in Pyjamas,adamb,0 : 1,2,0.667,0,13,4,4,18,61.4,-1.53%,0.83
 PGL Major Singapore 2026,2026-12-02 13:00,Ancient,Ninjas in Pyjamas,Krimbo,3 : 0,2,0.750,0,14,6,5,17,57.0,-3.19%,0.82
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Spirit,tN1R,6 : 2,6,0.786,1,24,17,4,18,93.2,+4.08%,1.53
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Spirit,magixx,0 : 1,7,0.857,1,24,11,2,15,85.6,+3.02%,1.46
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Spirit,donk,2 : 4,6,0.786,0,23,16,5,17,80.9,+0.20%,1.20
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Spirit,zont1x,4 : 4,5,0.786,0,19,10,6,20,95.8,-2.68%,1.19
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Spirit,sh1ro,4 : 1,4,0.643,0,18,4,2,16,58.1,-0.30%,0.99
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Nemiga,Xant3r,2 : 4,5,0.643,2,22,11,4,22,79.1,+3.46%,1.29
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Nemiga,khaN,3 : 5,7,0.571,2,21,7,5,19,69.7,+0.79%,0.97
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Nemiga,KaiR0N-,4 : 2,1,0.750,0,17,12,5,23,72.7,-1.28%,0.95
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Nemiga,syph0,1 : 3,5,0.679,0,16,10,9,23,58.9,-1.91%,0.79
+PGL Major Singapore 2026,2026-12-03 04:00,Nuke,Nemiga,robo,2 : 2,1,0.643,0,10,2,8,22,45.6,-5.38%,0.59
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Spirit,donk,5 : 2,7,0.714,0,23,15,3,12,108.9,+3.00%,1.62
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Spirit,magixx,1 : 1,5,0.857,1,16,7,3,11,74.0,+3.75%,1.41
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Spirit,zont1x,2 : 2,3,0.857,0,12,3,6,12,67.8,+1.75%,1.12
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Spirit,sh1ro,2 : 2,2,0.810,0,14,3,2,11,68.9,+1.74%,1.10
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Spirit,tN1R,2 : 2,1,0.857,0,10,6,2,12,59.1,+0.26%,0.99
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Nemiga,syph0,1 : 3,5,0.667,0,15,13,4,14,91.2,+2.71%,1.36
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Nemiga,KaiR0N-,4 : 1,4,0.762,0,16,11,1,16,84.0,+1.29%,1.28
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Nemiga,khaN,2 : 0,1,0.762,1,12,3,0,14,53.2,-3.21%,0.81
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Nemiga,robo,1 : 4,2,0.714,0,11,4,7,16,59.0,-6.06%,0.63
+PGL Major Singapore 2026,2026-12-03 04:00,Cache,Nemiga,Xant3r,1 : 4,1,0.476,0,4,2,6,15,35.0,-5.23%,0.49
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,MOUZ,xelex,1 : 1,7,0.737,1,18,13,7,12,91.0,+8.66%,1.77
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,MOUZ,torzsi,3 : 0,5,0.789,0,19,7,9,13,89.8,+7.80%,1.63
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,MOUZ,Spinx,2 : 0,4,0.842,0,17,4,8,8,74.4,-0.04%,1.13
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,MOUZ,PR,1 : 1,1,0.842,0,10,6,13,11,78.8,+1.60%,1.07
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,MOUZ,xertioN,2 : 7,2,0.737,0,9,6,6,14,65.0,-3.87%,0.76
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,100 Thieves,sirah,2 : 2,4,0.737,1,16,9,3,15,80.9,+1.78%,1.27
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,100 Thieves,device,2 : 1,4,0.789,0,15,7,6,14,84.7,-2.42%,1.21
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,100 Thieves,Gizmy,5 : 3,3,0.737,0,14,5,9,16,88.4,-0.66%,1.07
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,100 Thieves,rain,0 : 2,1,0.684,0,6,3,4,16,40.0,-7.05%,0.57
+PGL Major Singapore 2026,2026-12-03 04:00,Inferno,100 Thieves,poiii,0 : 2,2,0.632,0,7,2,4,15,38.3,-6.88%,0.52
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,MOUZ,xelex,2 : 3,3,0.556,0,14,13,1,14,88.7,+0.56%,1.15
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,MOUZ,PR,2 : 0,2,0.667,0,10,6,1,12,54.8,-2.70%,1.02
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,MOUZ,Spinx,0 : 1,1,0.556,0,7,5,3,13,75.9,-2.51%,0.79
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,MOUZ,xertioN,2 : 5,2,0.556,0,8,6,4,15,59.4,-6.82%,0.73
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,MOUZ,torzsi,0 : 3,0,0.667,0,7,3,5,13,38.4,-6.35%,0.54
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,100 Thieves,sirah,4 : 0,6,0.889,0,22,10,6,10,124.3,+8.44%,2.03
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,100 Thieves,poiii,2 : 2,3,0.833,0,14,10,5,9,91.4,+4.21%,1.40
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,100 Thieves,rain,1 : 2,1,0.778,1,8,3,5,7,62.8,+3.53%,1.14
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,100 Thieves,Gizmy,3 : 0,4,0.778,0,14,7,2,10,60.0,-0.07%,1.03
+PGL Major Singapore 2026,2026-12-03 04:00,Mirage,100 Thieves,device,2 : 2,1,0.833,0,8,2,4,10,59.3,+0.78%,0.91
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,MOUZ,PR,2 : 1,5,0.818,2,17,13,7,14,87.5,+5.69%,1.46
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,MOUZ,xertioN,4 : 3,6,0.727,1,24,14,9,17,109.5,+2.13%,1.45
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,MOUZ,Spinx,2 : 1,3,0.682,0,14,3,3,16,63.6,-1.20%,1.05
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,MOUZ,xelex,2 : 4,3,0.727,0,12,7,8,16,67.2,+3.76%,1.03
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,MOUZ,torzsi,1 : 2,3,0.591,1,13,4,6,15,44.0,-3.51%,0.69
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,100 Thieves,device,4 : 1,5,0.727,0,17,9,5,16,74.3,+2.48%,1.22
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,100 Thieves,rain,3 : 3,4,0.818,1,20,14,4,14,84.4,-2.72%,1.21
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,100 Thieves,Gizmy,1 : 3,5,0.682,0,14,13,8,18,81.5,-0.06%,1.02
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,100 Thieves,poiii,2 : 2,4,0.636,0,17,10,6,16,77.2,-1.79%,1.02
+PGL Major Singapore 2026,2026-12-03 04:00,Dust2,100 Thieves,sirah,1 : 2,2,0.636,0,10,7,3,16,57.7,-4.77%,0.75
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,FUT,dziugss,2 : 1,4,0.789,0,16,13,4,11,101.7,+8.51%,1.72
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,FUT,SunPayus,1 : 0,3,0.737,0,14,5,2,8,69.0,+7.21%,1.45
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,FUT,Krabeni,4 : 2,5,0.684,0,17,11,3,11,93.2,+2.35%,1.39
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,FUT,dem0n,3 : 2,1,0.842,0,12,6,0,12,58.3,-0.65%,0.98
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,FUT,xfl0ud,1 : 3,1,0.579,0,7,1,2,12,49.9,-4.56%,0.66
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,G2,HeavyGod,3 : 2,7,0.842,0,22,13,2,12,109.1,+6.98%,2.08
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,G2,NertZ,2 : 1,2,0.684,0,12,6,1,15,69.2,-2.47%,0.90
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,G2,r1nkle,2 : 0,2,0.579,0,10,3,5,12,56.7,-6.14%,0.70
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,G2,huNter-,0 : 2,1,0.526,0,4,3,6,12,42.5,-4.67%,0.55
+PGL Major Singapore 2026,2026-12-03 06:30,Mirage,G2,MATYS,1 : 6,2,0.474,0,6,2,3,15,40.5,-6.57%,0.51
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,FUT,xfl0ud,1 : 3,6,0.824,0,21,13,9,9,115.2,+10.58%,2.12
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,FUT,dziugss,0 : 0,6,1.000,0,20,9,7,8,119.2,+6.05%,2.05
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,FUT,SunPayus,6 : 1,4,0.824,0,16,7,2,9,85.5,+4.63%,1.47
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,FUT,dem0n,1 : 2,4,0.765,0,12,6,4,11,72.4,+2.06%,1.31
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,FUT,Krabeni,2 : 1,1,0.882,0,6,2,8,12,54.6,+0.44%,0.94
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,G2,NertZ,3 : 2,1,0.706,1,10,7,4,14,77.4,+2.55%,1.04
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,G2,HeavyGod,1 : 3,1,0.588,0,9,5,2,15,58.4,-5.45%,0.74
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,G2,MATYS,1 : 1,1,0.647,0,10,3,2,15,58.9,-7.34%,0.71
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,G2,r1nkle,2 : 2,3,0.471,0,10,5,5,15,70.6,-7.46%,0.70
+PGL Major Singapore 2026,2026-12-03 06:30,Dust2,G2,huNter-,0 : 2,1,0.647,0,9,5,4,16,74.8,-6.67%,0.68
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,BETBOOM,Boombl4,4 : 5,4,0.870,0,17,7,4,17,80.1,+2.15%,1.27
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,BETBOOM,S1ren,4 : 1,4,0.739,0,19,8,5,14,97.2,-2.12%,1.24
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,BETBOOM,d1Ledez,2 : 0,4,0.826,0,16,6,8,15,75.3,-1.37%,1.07
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,BETBOOM,zorte,3 : 0,3,0.739,0,13,5,6,13,58.4,+0.06%,0.94
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,BETBOOM,Magnojez,2 : 2,1,0.652,0,9,6,4,14,60.7,-8.43%,0.59
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,Legacy,try,2 : 0,5,0.783,2,17,2,6,10,77.6,+6.38%,1.38
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,Legacy,dumau,5 : 5,6,0.609,0,18,9,3,16,77.7,+4.82%,1.35
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,Legacy,latto,0 : 5,3,0.565,1,13,9,3,16,65.3,+4.09%,1.11
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,Legacy,arT,1 : 2,2,0.783,0,14,6,4,16,72.3,-3.63%,0.88
+PGL Major Singapore 2026,2026-12-03 07:10,Ancient,Legacy,ksloks,0 : 3,3,0.739,0,11,10,4,16,54.8,-1.95%,0.78
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,BETBOOM,Magnojez,4 : 2,6,0.682,0,22,11,5,15,101.0,+5.91%,1.68
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,BETBOOM,zorte,4 : 1,5,0.682,2,14,7,2,13,71.2,+3.16%,1.14
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,BETBOOM,Boombl4,2 : 2,4,0.682,0,14,7,1,13,65.4,-0.17%,1.11
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,BETBOOM,d1Ledez,2 : 3,2,0.864,0,12,9,8,13,71.2,+0.26%,1.03
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,BETBOOM,S1ren,1 : 1,2,0.682,0,9,3,4,16,41.4,-1.15%,0.73
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,Legacy,ksloks,3 : 3,6,0.591,0,22,9,2,13,101.1,+4.03%,1.53
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,Legacy,latto,1 : 0,5,0.909,0,17,14,5,11,75.4,+3.74%,1.38
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,Legacy,dumau,4 : 6,4,0.636,0,15,7,4,17,80.6,-4.32%,0.78
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,Legacy,arT,0 : 1,2,0.545,0,10,3,5,16,46.9,-5.16%,0.71
+PGL Major Singapore 2026,2026-12-03 07:10,Nuke,Legacy,try,1 : 3,0,0.636,0,6,3,2,14,38.6,-6.31%,0.49
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,BETBOOM,Magnojez,4 : 5,8,0.708,0,24,9,5,17,93.8,+4.27%,1.56
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,BETBOOM,d1Ledez,3 : 2,6,0.667,0,20,13,7,19,90.2,+3.22%,1.34
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,BETBOOM,zorte,1 : 2,4,0.625,1,14,7,5,17,68.3,-0.39%,0.95
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,BETBOOM,S1ren,2 : 0,1,0.583,0,14,6,4,19,56.5,-1.79%,0.81
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,BETBOOM,Boombl4,3 : 2,1,0.708,0,8,4,5,18,57.5,-7.96%,0.50
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,Legacy,latto,4 : 0,7,0.833,0,26,15,5,15,110.4,+6.61%,1.82
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,Legacy,ksloks,1 : 2,5,0.667,2,16,7,5,15,65.9,+5.54%,1.28
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,Legacy,try,3 : 4,6,0.708,1,21,7,6,16,91.4,+1.49%,1.18
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,Legacy,dumau,2 : 2,6,0.625,0,15,3,6,16,69.3,-5.50%,0.80
+PGL Major Singapore 2026,2026-12-03 07:10,Cache,Legacy,arT,1 : 5,3,0.708,0,9,8,7,19,62.7,-5.89%,0.74
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,Falcons,m0NESY,6 : 0,10,0.800,1,32,8,5,16,113.7,+8.19%,1.88
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,Falcons,kyousuke,4 : 5,5,0.667,0,19,12,2,21,55.7,-2.24%,0.91
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,Falcons,TeSeS,4 : 1,4,0.700,1,17,9,3,19,63.0,-1.91%,0.87
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,Falcons,karrigan,1 : 4,3,0.800,0,10,7,13,23,59.4,-1.93%,0.80
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,Falcons,NiKo,1 : 4,1,0.667,0,12,6,4,22,56.2,-6.33%,0.60
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,1win,Ax1Le,3 : 2,9,0.767,0,28,15,8,19,101.7,+2.22%,1.42
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,1win,fame,1 : 3,5,0.733,0,21,15,12,17,86.5,+0.59%,1.29
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,1win,ArtFr0st,3 : 1,4,0.867,2,19,4,2,12,55.1,+1.94%,1.10
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,1win,nafany,4 : 3,1,0.800,0,15,7,4,22,51.0,-1.22%,0.88
+PGL Major Singapore 2026,2026-12-03 08:35,Anubis,1win,BELCHONOKK,3 : 7,4,0.667,1,17,8,7,20,63.8,-0.78%,0.88
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,Falcons,m0NESY,3 : 1,6,0.750,1,21,11,3,14,93.2,+6.78%,1.53
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,Falcons,karrigan,1 : 2,2,0.792,1,13,7,5,14,56.5,+2.17%,1.10
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,Falcons,NiKo,3 : 3,4,0.625,0,16,11,5,14,75.8,-2.85%,0.99
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,Falcons,TeSeS,3 : 6,3,0.625,0,10,7,4,18,57.2,-3.30%,0.69
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,Falcons,kyousuke,1 : 1,0,0.667,0,8,5,1,16,41.3,-7.05%,0.49
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,1win,nafany,2 : 2,3,0.750,0,17,13,6,13,81.0,+4.07%,1.38
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,1win,Ax1Le,3 : 1,2,0.750,0,16,7,11,14,69.2,+2.01%,1.18
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,1win,fame,4 : 3,3,0.667,1,14,10,4,17,63.8,+0.92%,1.04
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,1win,BELCHONOKK,2 : 5,4,0.667,0,15,9,6,14,70.5,+0.25%,0.99
+PGL Major Singapore 2026,2026-12-03 08:35,Mirage,1win,ArtFr0st,2 : 0,2,0.833,0,13,1,3,10,46.0,-3.01%,0.82
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Vitality,ZywOo,7 : 3,7,0.828,0,28,12,11,19,98.2,+4.05%,1.42
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Vitality,flameZ,1 : 2,6,0.828,0,22,12,6,18,72.5,+2.22%,1.34
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Vitality,ropz,3 : 0,4,0.897,1,21,10,7,18,80.0,+1.86%,1.25
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Vitality,apEX,6 : 5,5,0.655,0,21,11,10,19,66.3,+0.54%,1.06
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Vitality,mezii,1 : 1,5,0.724,0,17,11,11,17,78.3,-2.93%,0.98
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Astralis,Anlelele,1 : 1,6,0.724,1,22,9,7,22,77.7,+0.50%,1.19
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Astralis,ryu,0 : 4,5,0.552,2,17,13,6,21,74.0,+1.46%,1.15
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Astralis,Staehr,3 : 5,3,0.724,1,16,9,11,21,69.9,-0.81%,0.94
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Astralis,phzy,5 : 3,6,0.586,0,23,10,3,24,70.3,-4.44%,0.80
+PGL Major Singapore 2026,2026-12-03 10:45,Dust2,Astralis,siuhy,2 : 5,3,0.552,1,12,6,5,21,50.7,-2.45%,0.69
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Vitality,ZywOo,4 : 2,10,0.828,0,31,20,11,20,115.0,+7.04%,1.77
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Vitality,ropz,3 : 3,10,0.828,1,29,16,5,21,86.4,+2.59%,1.37
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Vitality,flameZ,3 : 3,2,0.724,0,17,11,9,20,74.1,+1.05%,1.17
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Vitality,mezii,0 : 1,7,0.690,1,25,13,4,20,72.8,-2.50%,1.15
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Vitality,apEX,3 : 7,0,0.793,0,9,6,13,22,58.0,-4.87%,0.66
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Astralis,phzy,4 : 0,11,0.793,2,34,11,9,21,103.2,+6.77%,1.73
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Astralis,Staehr,4 : 2,8,0.759,1,28,13,10,21,99.3,+0.03%,1.31
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Astralis,Anlelele,4 : 3,4,0.724,1,19,13,8,21,72.1,+2.01%,1.17
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Astralis,ryu,1 : 1,2,0.759,0,13,7,6,23,57.7,-6.41%,0.68
+PGL Major Singapore 2026,2026-12-03 10:45,Cache,Astralis,siuhy,3 : 7,2,0.586,0,9,4,10,26,54.6,-5.70%,0.59
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,FURIA,molodoy,3 : 0,6,0.933,0,23,6,1,4,127.6,+14.53%,2.54
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,FURIA,KSCERATO,2 : 0,5,1.000,0,17,8,6,6,122.2,+8.29%,1.99
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,FURIA,FalleN,4 : 0,2,0.933,0,10,7,3,7,57.9,+1.61%,1.19
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,FURIA,yuurih,1 : 1,1,0.867,0,8,4,6,5,69.3,+0.98%,1.11
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,FURIA,YEKINDAR,1 : 3,4,0.800,0,11,7,7,10,86.6,+0.09%,1.04
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,Natus Vincere,b1t,2 : 2,0,0.667,0,8,4,2,14,70.2,-4.52%,0.82
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,Natus Vincere,iM,1 : 2,0,0.733,0,7,5,4,15,64.1,-2.94%,0.74
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,Natus Vincere,makazze,1 : 4,1,0.533,0,5,2,2,13,50.3,-5.75%,0.58
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,Natus Vincere,w0nderful,0 : 2,2,0.333,0,8,4,1,14,45.6,-7.79%,0.50
+PGL Major Singapore 2026,2026-12-03 11:25,Mirage,Natus Vincere,Aleksib,0 : 1,0,0.267,0,4,1,4,13,31.8,-4.51%,0.45
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,FURIA,KSCERATO,0 : 2,3,0.739,1,15,7,10,14,81.7,+2.96%,1.31
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,FURIA,FalleN,0 : 1,7,0.696,1,21,11,6,14,72.8,+1.39%,1.25
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,FURIA,molodoy,4 : 2,6,0.696,0,17,5,5,15,74.6,+0.49%,1.05
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,FURIA,yuurih,1 : 2,3,0.652,0,14,6,1,14,61.0,+0.59%,1.02
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,FURIA,YEKINDAR,4 : 6,1,0.609,0,9,5,9,17,66.8,+1.95%,0.90
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,Natus Vincere,b1t,5 : 1,7,0.652,0,19,8,5,16,95.6,+1.45%,1.28
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,Natus Vincere,makazze,3 : 5,4,0.783,0,19,9,6,16,87.5,-3.53%,1.15
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,Natus Vincere,iM,2 : 0,1,0.696,0,12,4,5,15,66.0,-1.55%,0.85
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,Natus Vincere,Aleksib,2 : 4,3,0.652,0,11,4,9,16,50.7,-1.33%,0.81
+PGL Major Singapore 2026,2026-12-03 11:25,Inferno,Natus Vincere,w0nderful,1 : 0,2,0.565,0,11,3,0,14,46.7,-3.04%,0.70
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,FURIA,KSCERATO,2 : 1,6,0.750,0,25,10,6,15,100.4,+2.02%,1.41
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,FURIA,yuurih,0 : 4,4,0.792,0,16,7,5,14,69.0,-2.49%,0.89
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,FURIA,molodoy,2 : 2,4,0.667,0,15,3,5,18,73.7,-2.52%,0.86
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,FURIA,FalleN,4 : 1,3,0.625,1,13,5,5,18,60.2,-0.32%,0.84
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,FURIA,YEKINDAR,2 : 6,3,0.750,0,12,8,7,18,66.0,-2.93%,0.81
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,Natus Vincere,makazze,6 : 2,5,0.833,0,21,11,4,16,94.3,+6.12%,1.63
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,Natus Vincere,w0nderful,1 : 0,4,0.875,2,17,4,9,14,77.4,+7.85%,1.58
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,Natus Vincere,Aleksib,2 : 3,4,0.667,0,15,8,7,15,73.0,+1.33%,1.07
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,Natus Vincere,b1t,2 : 4,5,0.625,0,14,9,6,18,65.4,-1.46%,0.93
+PGL Major Singapore 2026,2026-12-03 11:25,Ancient,Natus Vincere,iM,3 : 1,4,0.750,0,16,8,5,18,78.1,-7.62%,0.88
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Aurora,Wicadia,4 : 2,4,0.842,0,16,6,4,13,71.5,-1.85%,1.10
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Aurora,Jimpphat,0 : 2,5,0.737,0,17,4,4,13,70.5,-3.24%,0.96
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Aurora,XANTARES,4 : 2,3,0.684,0,12,3,5,14,73.1,-1.19%,0.90
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Aurora,kyxsan,2 : 1,0,0.789,0,7,5,10,17,92.0,-3.47%,0.84
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Aurora,woxic,0 : 2,0,0.684,0,5,1,3,12,30.6,-5.45%,0.50
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Ninjas in Pyjamas,xKacpersky,3 : 2,4,0.842,0,17,11,6,14,101.6,+5.30%,1.53
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Ninjas in Pyjamas,adamb,1 : 2,4,0.789,1,14,10,4,11,75.9,+3.66%,1.39
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Ninjas in Pyjamas,sjuush,2 : 3,4,0.737,0,13,8,6,14,76.7,+0.38%,1.20
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Ninjas in Pyjamas,stavn,2 : 0,4,0.842,0,13,6,3,9,65.2,+2.39%,1.15
+PGL Major Singapore 2026,2026-12-03 13:35,Nuke,Ninjas in Pyjamas,Krimbo,1 : 3,3,0.684,0,12,5,5,9,60.8,+3.47%,1.13
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Aurora,Jimpphat,3 : 1,6,0.850,0,23,12,4,9,119.0,+7.22%,2.04
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Aurora,Wicadia,2 : 2,5,0.600,0,19,7,2,11,91.5,+2.01%,1.43
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Aurora,XANTARES,5 : 1,2,0.850,0,13,8,8,10,77.4,+5.06%,1.36
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Aurora,kyxsan,0 : 3,2,0.700,0,10,6,6,12,55.9,-1.17%,0.87
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Aurora,woxic,0 : 3,2,0.600,0,7,4,7,9,53.6,-1.95%,0.76
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Ninjas in Pyjamas,Krimbo,4 : 2,2,0.800,0,13,10,2,13,87.6,-0.90%,1.18
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Ninjas in Pyjamas,stavn,3 : 2,4,0.550,0,13,2,0,14,69.0,+1.32%,0.91
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Ninjas in Pyjamas,sjuush,1 : 2,2,0.500,0,10,6,1,14,62.9,-1.83%,0.83
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Ninjas in Pyjamas,xKacpersky,2 : 3,1,0.700,0,8,3,7,15,50.0,-1.59%,0.71
+PGL Major Singapore 2026,2026-12-03 13:35,Dust2,Ninjas in Pyjamas,adamb,0 : 1,1,0.400,0,7,4,3,16,44.0,-8.16%,0.44
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Aurora,Wicadia,4 : 3,4,0.591,1,20,11,3,17,96.9,+4.29%,1.45
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Aurora,kyxsan,0 : 3,3,0.818,0,11,9,5,14,59.6,+0.26%,0.93
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Aurora,woxic,3 : 4,2,0.591,0,13,5,1,17,55.9,-2.69%,0.77
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Aurora,Jimpphat,1 : 0,2,0.591,0,12,7,4,15,61.4,-3.86%,0.66
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Aurora,XANTARES,1 : 3,2,0.682,0,9,3,5,16,54.1,-5.02%,0.60
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Ninjas in Pyjamas,adamb,4 : 4,4,0.727,0,20,13,3,13,85.6,+6.49%,1.69
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Ninjas in Pyjamas,Krimbo,0 : 0,4,0.773,1,15,9,8,11,77.7,+0.86%,1.46
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Ninjas in Pyjamas,sjuush,4 : 2,4,0.909,0,15,9,7,16,84.6,-0.59%,1.15
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Ninjas in Pyjamas,xKacpersky,2 : 2,5,0.727,0,17,10,3,13,69.4,+1.71%,1.13
+PGL Major Singapore 2026,2026-12-03 13:35,Mirage,Ninjas in Pyjamas,stavn,3 : 1,4,0.682,2,12,3,5,13,67.7,-1.44%,0.91
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,Spinx,4 : 0,4,0.826,0,18,12,6,10,87.6,+2.23%,1.31
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,PR,4 : 2,2,0.783,0,16,12,3,10,77.3,+1.40%,1.30
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,xelex,2 : 5,4,0.783,0,16,14,4,13,75.0,-1.26%,1.08
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,torzsi,1 : 3,2,0.783,0,12,4,7,8,59.7,-0.03%,1.08
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,xertioN,2 : 0,2,0.826,0,16,7,7,13,70.2,-0.13%,1.02
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,syph0,3 : 2,4,0.696,0,15,5,5,15,76.3,+5.34%,1.34
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,khaN,2 : 1,5,0.565,0,17,4,3,15,65.3,+2.49%,1.11
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,KaiR0N-,3 : 2,1,0.565,1,8,5,2,16,51.1,-1.45%,0.75
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,Xant3r,1 : 6,2,0.565,1,8,3,3,17,41.0,-4.13%,0.58
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,robo,1 : 2,0,0.565,0,6,1,5,16,41.3,-5.12%,0.54
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,Spinx,4 : 2,0,0.588,0,9,6,0,14,53.8,-0.31%,0.86
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,torzsi,1 : 1,2,0.647,0,11,7,2,12,64.4,-4.23%,0.80
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,xertioN,1 : 1,0,0.588,0,8,6,2,13,60.2,-4.05%,0.75
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,PR,2 : 1,1,0.529,0,10,3,2,15,90.7,-6.68%,0.75
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,xelex,0 : 4,1,0.294,0,3,2,2,15,31.8,-7.14%,0.35
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,syph0,1 : 0,5,0.824,0,14,6,3,7,81.7,+7.97%,1.74
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,Xant3r,2 : 1,4,0.882,0,16,12,3,7,94.2,+7.88%,1.73
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,khaN,2 : 3,3,0.824,0,13,6,1,7,82.3,+8.38%,1.63
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,KaiR0N-,3 : 2,5,0.765,0,18,13,4,10,104.6,+2.91%,1.57
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,robo,1 : 2,0,0.706,0,8,4,6,10,57.5,-4.73%,0.71
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,Spinx,0 : 2,4,0.708,0,19,12,3,16,87.4,+5.34%,1.45
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,PR,4 : 2,4,0.792,0,20,8,8,14,83.0,+0.49%,1.23
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,xertioN,1 : 4,4,0.750,0,18,10,10,13,84.7,-0.10%,1.14
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,torzsi,2 : 2,5,0.708,0,16,6,3,14,67.1,+1.89%,1.10
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,xelex,4 : 3,3,0.708,0,14,8,5,16,64.2,-5.26%,0.75
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,KaiR0N-,4 : 3,3,0.792,0,17,11,4,17,74.3,+0.89%,1.11
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,syph0,1 : 1,3,0.708,0,17,9,7,18,83.7,-0.36%,1.04
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,robo,4 : 4,3,0.708,1,15,5,7,19,67.4,+1.82%,1.02
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,khaN,2 : 3,6,0.625,0,16,8,9,17,76.0,-1.30%,0.97
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,Xant3r,2 : 0,1,0.625,1,8,5,2,16,50.2,-3.42%,0.73
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,MATYS,1 : 0,5,0.900,2,19,11,8,9,100.2,+12.98%,2.08
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,HeavyGod,4 : 3,6,0.700,1,19,12,9,10,92.8,+8.23%,1.85
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,huNter-,2 : 0,6,0.600,0,16,8,3,13,88.3,+0.77%,1.17
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,r1nkle,2 : 2,3,0.750,0,10,4,7,13,57.9,-0.75%,0.93
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,NertZ,1 : 5,1,0.700,0,8,4,4,12,46.8,-6.73%,0.62
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,dumau,5 : 0,5,0.750,1,21,10,2,13,112.5,+3.65%,1.73
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,latto,1 : 2,3,0.600,0,10,4,7,15,66.0,-1.10%,0.81
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,try,1 : 2,3,0.800,0,11,3,4,13,68.0,-3.58%,0.76
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,ksloks,1 : 2,3,0.450,1,8,4,1,14,41.0,-5.21%,0.57
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,arT,2 : 4,2,0.600,0,7,3,4,18,42.0,-9.19%,0.45
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,HeavyGod,5 : 4,7,0.759,0,24,16,1,19,91.6,+2.49%,1.41
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,huNter-,1 : 0,5,0.690,1,21,10,1,19,76.3,+5.03%,1.36
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,MATYS,3 : 2,4,0.621,0,18,13,4,18,68.9,+3.27%,1.19
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,r1nkle,3 : 3,4,0.655,0,16,6,2,17,57.1,+1.24%,1.11
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,NertZ,3 : 5,1,0.552,0,8,2,6,19,48.3,-4.16%,0.61
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,arT,2 : 1,7,0.759,0,25,15,8,17,81.7,+3.67%,1.48
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,try,4 : 5,5,0.759,1,20,3,4,18,76.7,+0.54%,1.05
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,dumau,5 : 3,3,0.793,0,16,4,7,18,55.1,-2.12%,0.85
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,latto,1 : 3,5,0.724,0,13,7,5,16,52.3,-4.53%,0.73
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,ksloks,2 : 3,4,0.586,0,15,8,8,20,67.8,-6.25%,0.67
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,r1nkle,2 : 0,7,0.667,1,21,7,4,13,92.8,+8.24%,1.62
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,huNter-,4 : 2,3,0.667,1,15,8,2,17,59.4,+1.07%,1.09
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,MATYS,2 : 2,4,0.792,0,13,8,2,17,64.8,-1.79%,0.89
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,HeavyGod,1 : 6,2,0.667,0,8,5,5,17,47.1,-3.72%,0.70
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,NertZ,1 : 4,2,0.542,0,9,5,6,18,58.1,-6.77%,0.64
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,latto,5 : 1,7,0.833,0,22,14,7,13,94.0,+4.84%,1.57
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,dumau,4 : 3,4,0.917,0,20,7,5,13,79.4,+2.51%,1.47
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,try,2 : 2,4,0.792,0,17,6,7,11,71.3,+0.11%,1.04
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,arT,2 : 2,1,0.708,0,11,5,9,16,75.0,-0.86%,0.92
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,ksloks,1 : 2,2,0.792,1,12,3,5,13,52.9,-3.63%,0.79
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,m0NESY,7 : 0,6,0.750,0,21,11,2,13,100.9,+7.02%,1.79
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,TeSeS,2 : 2,3,0.650,0,13,9,2,15,62.4,-1.28%,1.00
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,kyousuke,0 : 3,2,0.650,0,10,8,7,15,67.2,-4.27%,0.74
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,NiKo,1 : 3,1,0.500,0,6,3,2,15,54.0,-4.99%,0.59
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,karrigan,0 : 2,0,0.650,0,4,1,3,15,32.2,-6.90%,0.43
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,adamb,2 : 2,5,0.800,0,18,11,5,7,94.0,+6.40%,1.72
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,Krimbo,2 : 1,5,0.750,0,16,10,3,12,84.9,+2.48%,1.31
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,xKacpersky,3 : 2,4,0.750,0,14,4,4,13,73.8,+2.33%,1.19
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,sjuush,3 : 3,3,0.850,0,16,6,5,13,79.8,-0.78%,1.10
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,stavn,0 : 2,1,0.850,0,9,3,8,9,56.7,-0.02%,0.87
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,kyousuke,3 : 2,6,0.789,1,16,6,4,17,95.7,-1.89%,1.20
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,NiKo,1 : 1,3,0.632,0,13,5,2,14,73.1,+1.42%,1.10
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,TeSeS,0 : 0,2,0.684,1,10,8,6,12,74.4,+2.05%,1.09
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,m0NESY,2 : 5,1,0.474,0,6,2,2,15,37.6,-6.62%,0.40
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,karrigan,2 : 3,1,0.368,0,5,1,1,15,35.7,-8.33%,0.35
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,Krimbo,3 : 0,6,0.895,0,19,15,7,8,105.7,+8.60%,2.05
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,stavn,3 : 1,4,0.789,0,16,3,6,9,88.2,+7.41%,1.61
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,sjuush,0 : 2,5,0.842,0,17,11,2,8,84.9,+3.33%,1.58
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,xKacpersky,4 : 2,1,0.632,0,9,0,4,13,73.4,-1.66%,0.88
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,adamb,1 : 3,2,0.684,0,12,5,2,13,60.8,-4.32%,0.81
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,w0nderful,6 : 2,9,0.821,0,26,15,6,19,90.9,+0.14%,1.36
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,iM,3 : 2,6,0.821,1,26,14,9,22,89.6,+1.29%,1.32
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,b1t,4 : 1,6,0.750,0,22,16,6,21,93.5,-4.86%,1.00
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,makazze,4 : 5,3,0.786,1,18,6,9,20,76.2,-1.23%,0.98
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,Aleksib,0 : 1,3,0.750,1,14,9,9,18,52.4,-4.75%,0.75
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,mezii,2 : 2,9,0.714,2,28,12,4,22,87.3,+8.23%,1.65
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,ZywOo,2 : 3,8,0.643,3,23,11,7,19,89.1,+8.35%,1.59
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,ropz,3 : 2,4,0.714,1,16,6,5,20,65.0,-1.58%,1.00
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,apEX,3 : 4,2,0.607,1,14,7,11,22,66.3,-0.66%,0.84
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,flameZ,1 : 6,5,0.643,0,18,11,9,23,80.4,-4.92%,0.69
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,b1t,3 : 0,5,0.792,0,24,15,8,17,114.6,+7.06%,1.70
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,Aleksib,0 : 1,5,0.917,1,22,8,11,16,98.8,+3.04%,1.59
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,makazze,3 : 2,4,0.667,0,18,9,4,19,72.1,-1.76%,1.02
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,w0nderful,4 : 3,4,0.667,2,15,8,4,14,62.0,+0.90%,1.02
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,iM,3 : 5,0,0.625,0,7,2,6,19,42.4,-6.88%,0.48
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,ZywOo,4 : 2,6,0.792,1,23,10,6,15,92.1,+4.56%,1.54
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,ropz,1 : 2,4,0.792,0,18,9,5,14,77.4,+0.99%,1.29
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,flameZ,2 : 3,2,0.792,0,17,7,7,20,75.5,+1.68%,1.09
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,mezii,2 : 3,5,0.625,0,16,13,8,20,72.3,-5.68%,0.79
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,apEX,2 : 3,2,0.792,0,11,6,9,17,67.4,-3.91%,0.76
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,b1t,2 : 1,3,0.826,0,16,10,8,14,85.3,+3.22%,1.32
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,Aleksib,2 : 0,5,0.739,0,19,12,8,15,70.3,+2.73%,1.28
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,w0nderful,2 : 1,4,0.870,0,16,4,5,12,62.7,+2.16%,1.23
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,iM,1 : 2,4,0.652,0,13,9,9,19,73.3,-6.30%,0.76
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,makazze,4 : 8,1,0.609,0,9,6,5,17,50.6,-6.32%,0.57
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,ZywOo,5 : 2,6,0.739,0,23,14,6,17,124.1,+5.91%,1.61
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,ropz,2 : 0,3,0.783,1,18,13,3,16,82.3,+2.07%,1.24
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,flameZ,4 : 3,4,0.826,1,15,7,2,11,61.6,+3.42%,1.20
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,mezii,0 : 2,4,0.696,0,14,4,4,15,59.5,-1.67%,0.89
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,apEX,1 : 4,0,0.696,2,6,2,8,15,46.3,-5.21%,0.62
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,phzy,5 : 1,7,0.750,1,22,7,9,13,89.0,+4.07%,1.40
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,ryu,1 : 1,6,0.708,1,17,9,3,15,74.9,+3.88%,1.32
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,siuhy,3 : 4,3,0.625,0,12,6,3,16,43.1,-1.14%,0.82
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,Staehr,0 : 3,3,0.708,0,10,6,18,18,76.4,-4.35%,0.76
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,Anlelele,2 : 4,5,0.542,0,16,5,5,19,62.1,-5.63%,0.69
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,Boombl4,3 : 2,4,0.750,0,16,11,11,18,82.8,+3.62%,1.29
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,Magnojez,4 : 4,6,0.750,0,20,9,5,15,82.8,+2.96%,1.28
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,zorte,3 : 1,4,0.542,0,19,5,7,15,81.8,-0.67%,1.15
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,d1Ledez,2 : 1,3,0.792,0,13,5,10,13,62.8,-1.26%,1.02
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,S1ren,1 : 3,2,0.625,1,12,5,7,16,51.8,-1.47%,0.77
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,ryu,1 : 2,5,0.688,0,17,8,2,13,111.1,+0.20%,1.62
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,Anlelele,1 : 1,0,0.688,0,6,3,3,13,49.6,-2.02%,0.70
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,Staehr,1 : 3,0,0.562,0,6,3,4,14,53.6,-6.73%,0.55
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,siuhy,1 : 3,0,0.562,0,4,2,5,14,48.5,-6.43%,0.50
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,phzy,0 : 3,1,0.438,0,7,4,0,14,48.1,-7.79%,0.46
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,Magnojez,2 : 0,4,0.938,0,19,9,7,9,124.2,+11.85%,2.20
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,zorte,0 : 0,7,0.875,1,17,4,3,5,97.1,+7.59%,1.82
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,S1ren,4 : 1,5,0.812,0,15,5,4,7,86.2,+2.75%,1.34
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,d1Ledez,5 : 1,2,0.875,0,10,6,3,9,68.8,+5.23%,1.30
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,Boombl4,1 : 2,1,0.812,0,7,5,3,10,59.2,-4.64%,0.75
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,phzy,4 : 0,5,0.933,0,15,5,5,2,125.9,+9.56%,1.99
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,ryu,1 : 0,4,0.933,0,14,5,2,3,93.2,+7.69%,1.79
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,siuhy,4 : 2,5,0.867,0,16,8,1,6,90.9,+7.39%,1.71
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,Staehr,1 : 1,3,0.867,0,12,8,5,6,84.3,+1.59%,1.26
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,Anlelele,1 : 1,1,0.800,0,9,3,2,7,55.5,+0.10%,1.02
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,zorte,0 : 0,1,0.533,0,6,5,0,11,56.5,-2.84%,0.74
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,d1Ledez,2 : 1,0,0.533,0,4,3,2,13,49.6,-5.16%,0.60
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,Magnojez,2 : 4,0,0.333,0,5,3,0,14,35.9,-4.28%,0.52
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,Boombl4,0 : 4,0,0.400,0,4,2,1,13,44.3,-5.76%,0.50
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,S1ren,0 : 2,0,0.533,0,5,3,1,15,45.5,-8.29%,0.49
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,xfl0ud,3 : 1,6,0.727,0,19,8,3,10,82.6,+6.74%,1.62
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,dem0n,2 : 3,6,0.818,0,20,14,5,14,106.5,+4.31%,1.54
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,Krabeni,4 : 3,4,0.773,0,16,11,3,15,75.9,+0.02%,1.14
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,dziugss,2 : 3,3,0.773,1,12,5,7,12,68.5,-2.10%,0.90
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,SunPayus,0 : 1,1,0.773,0,7,1,5,11,37.9,-1.43%,0.78
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,tN1R,3 : 4,4,0.682,0,18,12,0,14,73.9,-0.16%,1.17
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,sh1ro,0 : 1,4,0.773,0,15,3,2,13,52.5,+1.44%,1.08
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,zont1x,3 : 2,2,0.545,0,10,6,4,16,69.8,-3.64%,0.83
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,donk,2 : 1,3,0.682,0,11,8,4,14,59.7,-2.21%,0.78
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,magixx,3 : 3,2,0.591,0,8,5,8,17,53.9,-2.94%,0.75
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,SunPayus,1 : 0,3,0.765,1,13,8,1,12,79.6,+1.53%,1.33
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,dziugss,1 : 1,3,0.647,0,10,5,3,14,70.9,+0.36%,1.12
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,xfl0ud,0 : 3,1,0.529,0,8,4,1,13,53.1,-5.48%,0.66
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,dem0n,1 : 2,1,0.529,0,5,5,2,14,46.5,-9.46%,0.52
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,Krabeni,1 : 7,0,0.471,0,4,1,2,17,41.7,-5.61%,0.49
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,magixx,3 : 0,6,0.824,0,19,11,5,7,108.1,+10.64%,2.02
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,tN1R,2 : 0,4,0.647,0,15,10,2,9,85.9,+4.94%,1.26
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,zont1x,3 : 0,1,0.882,0,13,5,5,7,77.2,+0.37%,1.25
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,donk,3 : 3,3,0.882,0,11,7,10,9,80.3,+2.06%,1.21
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,sh1ro,2 : 1,3,0.882,0,12,3,2,8,69.3,+0.65%,1.12
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,xfl0ud,4 : 2,5,0.667,0,16,12,4,12,81.8,+7.70%,1.79
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,dem0n,3 : 1,7,0.714,1,23,16,5,11,105.5,+6.79%,1.77
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,SunPayus,1 : 0,2,0.905,0,11,6,6,10,68.6,+2.74%,1.14
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,dziugss,2 : 0,3,0.619,0,9,8,5,12,53.5,-2.91%,0.90
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,Krabeni,4 : 4,3,0.667,0,14,8,2,15,67.9,-1.44%,0.89
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,donk,2 : 1,4,0.667,1,15,8,3,13,91.3,+3.46%,1.37
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,magixx,2 : 3,1,0.762,0,14,9,5,14,68.9,-1.18%,1.02
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,sh1ro,1 : 5,2,0.714,0,12,5,4,17,63.3,-3.73%,0.71
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,zont1x,0 : 1,2,0.524,0,9,3,0,13,45.4,-3.56%,0.61
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,tN1R,2 : 4,4,0.476,1,10,6,4,16,66.4,-7.86%,0.54
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,Wicadia,4 : 2,5,0.727,0,25,11,1,15,118.3,+2.42%,1.59
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,woxic,1 : 1,3,0.591,1,15,9,3,13,79.2,+5.36%,1.29
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,Jimpphat,3 : 2,2,0.727,0,15,11,6,13,84.9,+1.73%,1.21
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,XANTARES,3 : 1,5,0.636,0,14,9,5,16,68.8,+0.28%,1.00
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,kyxsan,2 : 3,2,0.682,0,8,4,9,13,47.7,-0.52%,0.89
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,poiii,1 : 1,4,0.727,0,15,9,5,13,78.2,-3.13%,1.07
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,device,2 : 4,5,0.591,0,12,6,11,15,76.7,+1.97%,1.04
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,rain,2 : 3,2,0.545,1,12,5,4,16,66.3,+0.26%,0.99
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,Gizmy,2 : 3,4,0.727,0,17,11,5,17,78.8,-4.59%,0.99
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,sirah,2 : 2,5,0.591,0,14,9,3,16,56.0,-3.78%,0.81
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,Jimpphat,3 : 1,6,0.833,0,23,14,5,11,94.5,+6.67%,1.79
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,Wicadia,1 : 1,5,0.667,0,20,7,0,14,74.5,-0.48%,1.15
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,kyxsan,3 : 2,2,0.708,1,13,6,6,16,62.5,+0.99%,1.09
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,woxic,4 : 2,2,0.750,0,15,9,6,15,66.9,-0.44%,1.08
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,XANTARES,3 : 4,3,0.750,0,13,10,3,17,66.2,-2.76%,0.82
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,device,3 : 0,4,0.708,0,17,5,2,13,70.0,+3.54%,1.23
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,rain,1 : 5,4,0.792,0,14,7,7,16,64.9,+1.32%,1.06
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,poiii,1 : 1,3,0.750,0,14,7,5,16,64.8,-0.14%,0.97
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,sirah,1 : 4,3,0.583,0,16,7,4,20,80.3,-6.17%,0.85
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,Gizmy,4 : 4,2,0.625,0,12,8,6,19,48.1,-2.54%,0.71
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,molodoy,6 : 0,4,0.895,0,18,5,3,9,95.4,+5.69%,1.64
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,YEKINDAR,2 : 3,4,0.895,0,17,10,5,10,84.8,+5.14%,1.63
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,FalleN,0 : 3,1,0.895,0,9,6,12,13,78.3,+0.36%,1.12
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,yuurih,0 : 0,2,0.789,0,10,6,4,7,51.2,+1.55%,1.11
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,KSCERATO,2 : 3,3,0.684,0,12,7,0,9,52.0,+0.07%,1.07
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,fame,2 : 2,4,0.526,1,15,11,3,15,83.1,+2.13%,1.24
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,ArtFr0st,1 : 2,2,0.737,0,9,4,1,10,51.8,+2.05%,0.94
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,Ax1Le,2 : 1,4,0.684,0,9,3,2,11,48.8,-2.28%,0.82
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,nafany,2 : 1,1,0.684,0,9,6,2,12,59.7,-6.02%,0.64
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,BELCHONOKK,2 : 4,0,0.421,0,5,4,3,18,41.2,-8.70%,0.32
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,molodoy,1 : 1,6,0.857,0,21,5,1,6,153.2,+7.26%,2.11
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,KSCERATO,1 : 1,3,1.000,0,10,2,5,3,73.5,+9.32%,1.77
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,YEKINDAR,4 : 1,6,0.857,0,16,11,3,8,117.7,+4.21%,1.76
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,yuurih,1 : 0,2,1.000,1,9,5,2,3,52.0,+8.24%,1.57
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,FalleN,4 : 0,3,0.857,1,11,4,4,7,79.5,+3.73%,1.33
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,fame,1 : 2,1,0.571,0,9,7,1,13,51.1,-2.76%,0.82
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,BELCHONOKK,2 : 3,2,0.429,0,7,4,2,14,63.3,-2.39%,0.71
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,nafany,0 : 3,1,0.571,0,5,4,3,14,58.6,-10.28%,0.57
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,ArtFr0st,0 : 1,1,0.357,0,4,0,3,12,37.8,-6.09%,0.44
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,Ax1Le,0 : 2,0,0.214,0,2,1,0,14,27.1,-11.25%,0.22
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,Spinx,4 : 0,4,0.826,0,18,12,6,10,87.6,+2.23%,1.31
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,PR,4 : 2,2,0.783,0,16,12,3,10,77.3,+1.40%,1.30
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,xelex,2 : 5,4,0.783,0,16,14,4,13,75.0,-1.26%,1.08
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,torzsi,1 : 3,2,0.783,0,12,4,7,8,59.7,-0.03%,1.08
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,MOUZ,xertioN,2 : 0,2,0.826,0,16,7,7,13,70.2,-0.13%,1.02
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,syph0,3 : 2,4,0.696,0,15,5,5,15,76.3,+5.34%,1.34
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,khaN,2 : 1,5,0.565,0,17,4,3,15,65.3,+2.49%,1.11
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,KaiR0N-,3 : 2,1,0.565,1,8,5,2,16,51.1,-1.45%,0.75
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,Xant3r,1 : 6,2,0.565,1,8,3,3,17,41.0,-4.13%,0.58
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Nemiga,robo,1 : 2,0,0.565,0,6,1,5,16,41.3,-5.12%,0.54
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,Spinx,4 : 2,0,0.588,0,9,6,0,14,53.8,-0.31%,0.86
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,torzsi,1 : 1,2,0.647,0,11,7,2,12,64.4,-4.23%,0.80
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,xertioN,1 : 1,0,0.588,0,8,6,2,13,60.2,-4.05%,0.75
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,PR,2 : 1,1,0.529,0,10,3,2,15,90.7,-6.68%,0.75
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,MOUZ,xelex,0 : 4,1,0.294,0,3,2,2,15,31.8,-7.14%,0.35
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,syph0,1 : 0,5,0.824,0,14,6,3,7,81.7,+7.97%,1.74
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,Xant3r,2 : 1,4,0.882,0,16,12,3,7,94.2,+7.88%,1.73
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,khaN,2 : 3,3,0.824,0,13,6,1,7,82.3,+8.38%,1.63
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,KaiR0N-,3 : 2,5,0.765,0,18,13,4,10,104.6,+2.91%,1.57
+PGL Major Singapore 2026,2026-12-04 04:00,Nuke,Nemiga,robo,1 : 2,0,0.706,0,8,4,6,10,57.5,-4.73%,0.71
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,Spinx,0 : 2,4,0.708,0,19,12,3,16,87.4,+5.34%,1.45
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,PR,4 : 2,4,0.792,0,20,8,8,14,83.0,+0.49%,1.23
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,xertioN,1 : 4,4,0.750,0,18,10,10,13,84.7,-0.10%,1.14
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,torzsi,2 : 2,5,0.708,0,16,6,3,14,67.1,+1.89%,1.10
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,MOUZ,xelex,4 : 3,3,0.708,0,14,8,5,16,64.2,-5.26%,0.75
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,KaiR0N-,4 : 3,3,0.792,0,17,11,4,17,74.3,+0.89%,1.11
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,syph0,1 : 1,3,0.708,0,17,9,7,18,83.7,-0.36%,1.04
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,robo,4 : 4,3,0.708,1,15,5,7,19,67.4,+1.82%,1.02
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,khaN,2 : 3,6,0.625,0,16,8,9,17,76.0,-1.30%,0.97
+PGL Major Singapore 2026,2026-12-04 04:00,Ancient,Nemiga,Xant3r,2 : 0,1,0.625,1,8,5,2,16,50.2,-3.42%,0.73
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,MATYS,1 : 0,5,0.900,2,19,11,8,9,100.2,+12.98%,2.08
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,HeavyGod,4 : 3,6,0.700,1,19,12,9,10,92.8,+8.23%,1.85
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,huNter-,2 : 0,6,0.600,0,16,8,3,13,88.3,+0.77%,1.17
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,r1nkle,2 : 2,3,0.750,0,10,4,7,13,57.9,-0.75%,0.93
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,G2,NertZ,1 : 5,1,0.700,0,8,4,4,12,46.8,-6.73%,0.62
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,dumau,5 : 0,5,0.750,1,21,10,2,13,112.5,+3.65%,1.73
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,latto,1 : 2,3,0.600,0,10,4,7,15,66.0,-1.10%,0.81
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,try,1 : 2,3,0.800,0,11,3,4,13,68.0,-3.58%,0.76
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,ksloks,1 : 2,3,0.450,1,8,4,1,14,41.0,-5.21%,0.57
+PGL Major Singapore 2026,2026-12-04 04:00,Dust2,Legacy,arT,2 : 4,2,0.600,0,7,3,4,18,42.0,-9.19%,0.45
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,HeavyGod,5 : 4,7,0.759,0,24,16,1,19,91.6,+2.49%,1.41
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,huNter-,1 : 0,5,0.690,1,21,10,1,19,76.3,+5.03%,1.36
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,MATYS,3 : 2,4,0.621,0,18,13,4,18,68.9,+3.27%,1.19
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,r1nkle,3 : 3,4,0.655,0,16,6,2,17,57.1,+1.24%,1.11
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,G2,NertZ,3 : 5,1,0.552,0,8,2,6,19,48.3,-4.16%,0.61
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,arT,2 : 1,7,0.759,0,25,15,8,17,81.7,+3.67%,1.48
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,try,4 : 5,5,0.759,1,20,3,4,18,76.7,+0.54%,1.05
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,dumau,5 : 3,3,0.793,0,16,4,7,18,55.1,-2.12%,0.85
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,latto,1 : 3,5,0.724,0,13,7,5,16,52.3,-4.53%,0.73
+PGL Major Singapore 2026,2026-12-04 04:00,Inferno,Legacy,ksloks,2 : 3,4,0.586,0,15,8,8,20,67.8,-6.25%,0.67
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,r1nkle,2 : 0,7,0.667,1,21,7,4,13,92.8,+8.24%,1.62
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,huNter-,4 : 2,3,0.667,1,15,8,2,17,59.4,+1.07%,1.09
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,MATYS,2 : 2,4,0.792,0,13,8,2,17,64.8,-1.79%,0.89
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,HeavyGod,1 : 6,2,0.667,0,8,5,5,17,47.1,-3.72%,0.70
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,G2,NertZ,1 : 4,2,0.542,0,9,5,6,18,58.1,-6.77%,0.64
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,latto,5 : 1,7,0.833,0,22,14,7,13,94.0,+4.84%,1.57
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,dumau,4 : 3,4,0.917,0,20,7,5,13,79.4,+2.51%,1.47
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,try,2 : 2,4,0.792,0,17,6,7,11,71.3,+0.11%,1.04
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,arT,2 : 2,1,0.708,0,11,5,9,16,75.0,-0.86%,0.92
+PGL Major Singapore 2026,2026-12-04 04:00,Mirage,Legacy,ksloks,1 : 2,2,0.792,1,12,3,5,13,52.9,-3.63%,0.79
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,m0NESY,7 : 0,6,0.750,0,21,11,2,13,100.9,+7.02%,1.79
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,TeSeS,2 : 2,3,0.650,0,13,9,2,15,62.4,-1.28%,1.00
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,kyousuke,0 : 3,2,0.650,0,10,8,7,15,67.2,-4.27%,0.74
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,NiKo,1 : 3,1,0.500,0,6,3,2,15,54.0,-4.99%,0.59
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Falcons,karrigan,0 : 2,0,0.650,0,4,1,3,15,32.2,-6.90%,0.43
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,adamb,2 : 2,5,0.800,0,18,11,5,7,94.0,+6.40%,1.72
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,Krimbo,2 : 1,5,0.750,0,16,10,3,12,84.9,+2.48%,1.31
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,xKacpersky,3 : 2,4,0.750,0,14,4,4,13,73.8,+2.33%,1.19
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,sjuush,3 : 3,3,0.850,0,16,6,5,13,79.8,-0.78%,1.10
+PGL Major Singapore 2026,2026-12-04 07:50,Dust2,Ninjas in Pyjamas,stavn,0 : 2,1,0.850,0,9,3,8,9,56.7,-0.02%,0.87
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,kyousuke,3 : 2,6,0.789,1,16,6,4,17,95.7,-1.89%,1.20
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,NiKo,1 : 1,3,0.632,0,13,5,2,14,73.1,+1.42%,1.10
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,TeSeS,0 : 0,2,0.684,1,10,8,6,12,74.4,+2.05%,1.09
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,m0NESY,2 : 5,1,0.474,0,6,2,2,15,37.6,-6.62%,0.40
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Falcons,karrigan,2 : 3,1,0.368,0,5,1,1,15,35.7,-8.33%,0.35
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,Krimbo,3 : 0,6,0.895,0,19,15,7,8,105.7,+8.60%,2.05
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,stavn,3 : 1,4,0.789,0,16,3,6,9,88.2,+7.41%,1.61
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,sjuush,0 : 2,5,0.842,0,17,11,2,8,84.9,+3.33%,1.58
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,xKacpersky,4 : 2,1,0.632,0,9,0,4,13,73.4,-1.66%,0.88
+PGL Major Singapore 2026,2026-12-04 07:50,Ancient,Ninjas in Pyjamas,adamb,1 : 3,2,0.684,0,12,5,2,13,60.8,-4.32%,0.81
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,w0nderful,6 : 2,9,0.821,0,26,15,6,19,90.9,+0.14%,1.36
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,iM,3 : 2,6,0.821,1,26,14,9,22,89.6,+1.29%,1.32
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,b1t,4 : 1,6,0.750,0,22,16,6,21,93.5,-4.86%,1.00
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,makazze,4 : 5,3,0.786,1,18,6,9,20,76.2,-1.23%,0.98
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Natus Vincere,Aleksib,0 : 1,3,0.750,1,14,9,9,18,52.4,-4.75%,0.75
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,mezii,2 : 2,9,0.714,2,28,12,4,22,87.3,+8.23%,1.65
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,ZywOo,2 : 3,8,0.643,3,23,11,7,19,89.1,+8.35%,1.59
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,ropz,3 : 2,4,0.714,1,16,6,5,20,65.0,-1.58%,1.00
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,apEX,3 : 4,2,0.607,1,14,7,11,22,66.3,-0.66%,0.84
+PGL Major Singapore 2026,2026-12-04 07:10,Cache,Vitality,flameZ,1 : 6,5,0.643,0,18,11,9,23,80.4,-4.92%,0.69
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,b1t,3 : 0,5,0.792,0,24,15,8,17,114.6,+7.06%,1.70
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,Aleksib,0 : 1,5,0.917,1,22,8,11,16,98.8,+3.04%,1.59
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,makazze,3 : 2,4,0.667,0,18,9,4,19,72.1,-1.76%,1.02
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,w0nderful,4 : 3,4,0.667,2,15,8,4,14,62.0,+0.90%,1.02
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Natus Vincere,iM,3 : 5,0,0.625,0,7,2,6,19,42.4,-6.88%,0.48
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,ZywOo,4 : 2,6,0.792,1,23,10,6,15,92.1,+4.56%,1.54
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,ropz,1 : 2,4,0.792,0,18,9,5,14,77.4,+0.99%,1.29
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,flameZ,2 : 3,2,0.792,0,17,7,7,20,75.5,+1.68%,1.09
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,mezii,2 : 3,5,0.625,0,16,13,8,20,72.3,-5.68%,0.79
+PGL Major Singapore 2026,2026-12-04 07:10,Anubis,Vitality,apEX,2 : 3,2,0.792,0,11,6,9,17,67.4,-3.91%,0.76
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,b1t,2 : 1,3,0.826,0,16,10,8,14,85.3,+3.22%,1.32
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,Aleksib,2 : 0,5,0.739,0,19,12,8,15,70.3,+2.73%,1.28
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,w0nderful,2 : 1,4,0.870,0,16,4,5,12,62.7,+2.16%,1.23
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,iM,1 : 2,4,0.652,0,13,9,9,19,73.3,-6.30%,0.76
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Natus Vincere,makazze,4 : 8,1,0.609,0,9,6,5,17,50.6,-6.32%,0.57
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,ZywOo,5 : 2,6,0.739,0,23,14,6,17,124.1,+5.91%,1.61
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,ropz,2 : 0,3,0.783,1,18,13,3,16,82.3,+2.07%,1.24
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,flameZ,4 : 3,4,0.826,1,15,7,2,11,61.6,+3.42%,1.20
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,mezii,0 : 2,4,0.696,0,14,4,4,15,59.5,-1.67%,0.89
+PGL Major Singapore 2026,2026-12-04 07:10,Inferno,Vitality,apEX,1 : 4,0,0.696,2,6,2,8,15,46.3,-5.21%,0.62
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,phzy,5 : 1,7,0.750,1,22,7,9,13,89.0,+4.07%,1.40
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,ryu,1 : 1,6,0.708,1,17,9,3,15,74.9,+3.88%,1.32
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,siuhy,3 : 4,3,0.625,0,12,6,3,16,43.1,-1.14%,0.82
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,Staehr,0 : 3,3,0.708,0,10,6,18,18,76.4,-4.35%,0.76
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,Astralis,Anlelele,2 : 4,5,0.542,0,16,5,5,19,62.1,-5.63%,0.69
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,Boombl4,3 : 2,4,0.750,0,16,11,11,18,82.8,+3.62%,1.29
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,Magnojez,4 : 4,6,0.750,0,20,9,5,15,82.8,+2.96%,1.28
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,zorte,3 : 1,4,0.542,0,19,5,7,15,81.8,-0.67%,1.15
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,d1Ledez,2 : 1,3,0.792,0,13,5,10,13,62.8,-1.26%,1.02
+PGL Major Singapore 2026,2026-12-04 10:00,Dust2,BETBOOM,S1ren,1 : 3,2,0.625,1,12,5,7,16,51.8,-1.47%,0.77
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,ryu,1 : 2,5,0.688,0,17,8,2,13,111.1,+0.20%,1.62
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,Anlelele,1 : 1,0,0.688,0,6,3,3,13,49.6,-2.02%,0.70
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,Staehr,1 : 3,0,0.562,0,6,3,4,14,53.6,-6.73%,0.55
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,siuhy,1 : 3,0,0.562,0,4,2,5,14,48.5,-6.43%,0.50
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,Astralis,phzy,0 : 3,1,0.438,0,7,4,0,14,48.1,-7.79%,0.46
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,Magnojez,2 : 0,4,0.938,0,19,9,7,9,124.2,+11.85%,2.20
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,zorte,0 : 0,7,0.875,1,17,4,3,5,97.1,+7.59%,1.82
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,S1ren,4 : 1,5,0.812,0,15,5,4,7,86.2,+2.75%,1.34
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,d1Ledez,5 : 1,2,0.875,0,10,6,3,9,68.8,+5.23%,1.30
+PGL Major Singapore 2026,2026-12-04 10:00,Cache,BETBOOM,Boombl4,1 : 2,1,0.812,0,7,5,3,10,59.2,-4.64%,0.75
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,phzy,4 : 0,5,0.933,0,15,5,5,2,125.9,+9.56%,1.99
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,ryu,1 : 0,4,0.933,0,14,5,2,3,93.2,+7.69%,1.79
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,siuhy,4 : 2,5,0.867,0,16,8,1,6,90.9,+7.39%,1.71
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,Staehr,1 : 1,3,0.867,0,12,8,5,6,84.3,+1.59%,1.26
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,Astralis,Anlelele,1 : 1,1,0.800,0,9,3,2,7,55.5,+0.10%,1.02
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,zorte,0 : 0,1,0.533,0,6,5,0,11,56.5,-2.84%,0.74
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,d1Ledez,2 : 1,0,0.533,0,4,3,2,13,49.6,-5.16%,0.60
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,Magnojez,2 : 4,0,0.333,0,5,3,0,14,35.9,-4.28%,0.52
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,Boombl4,0 : 4,0,0.400,0,4,2,1,13,44.3,-5.76%,0.50
+PGL Major Singapore 2026,2026-12-04 10:00,Mirage,BETBOOM,S1ren,0 : 2,0,0.533,0,5,3,1,15,45.5,-8.29%,0.49
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,xfl0ud,3 : 1,6,0.727,0,19,8,3,10,82.6,+6.74%,1.62
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,dem0n,2 : 3,6,0.818,0,20,14,5,14,106.5,+4.31%,1.54
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,Krabeni,4 : 3,4,0.773,0,16,11,3,15,75.9,+0.02%,1.14
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,dziugss,2 : 3,3,0.773,1,12,5,7,12,68.5,-2.10%,0.90
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,FUT,SunPayus,0 : 1,1,0.773,0,7,1,5,11,37.9,-1.43%,0.78
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,tN1R,3 : 4,4,0.682,0,18,12,0,14,73.9,-0.16%,1.17
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,sh1ro,0 : 1,4,0.773,0,15,3,2,13,52.5,+1.44%,1.08
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,zont1x,3 : 2,2,0.545,0,10,6,4,16,69.8,-3.64%,0.83
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,donk,2 : 1,3,0.682,0,11,8,4,14,59.7,-2.21%,0.78
+PGL Major Singapore 2026,2026-12-04 11:00,Anubis,Spirit,magixx,3 : 3,2,0.591,0,8,5,8,17,53.9,-2.94%,0.75
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,SunPayus,1 : 0,3,0.765,1,13,8,1,12,79.6,+1.53%,1.33
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,dziugss,1 : 1,3,0.647,0,10,5,3,14,70.9,+0.36%,1.12
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,xfl0ud,0 : 3,1,0.529,0,8,4,1,13,53.1,-5.48%,0.66
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,dem0n,1 : 2,1,0.529,0,5,5,2,14,46.5,-9.46%,0.52
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,FUT,Krabeni,1 : 7,0,0.471,0,4,1,2,17,41.7,-5.61%,0.49
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,magixx,3 : 0,6,0.824,0,19,11,5,7,108.1,+10.64%,2.02
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,tN1R,2 : 0,4,0.647,0,15,10,2,9,85.9,+4.94%,1.26
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,zont1x,3 : 0,1,0.882,0,13,5,5,7,77.2,+0.37%,1.25
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,donk,3 : 3,3,0.882,0,11,7,10,9,80.3,+2.06%,1.21
+PGL Major Singapore 2026,2026-12-04 11:00,Cache,Spirit,sh1ro,2 : 1,3,0.882,0,12,3,2,8,69.3,+0.65%,1.12
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,xfl0ud,4 : 2,5,0.667,0,16,12,4,12,81.8,+7.70%,1.79
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,dem0n,3 : 1,7,0.714,1,23,16,5,11,105.5,+6.79%,1.77
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,SunPayus,1 : 0,2,0.905,0,11,6,6,10,68.6,+2.74%,1.14
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,dziugss,2 : 0,3,0.619,0,9,8,5,12,53.5,-2.91%,0.90
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,FUT,Krabeni,4 : 4,3,0.667,0,14,8,2,15,67.9,-1.44%,0.89
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,donk,2 : 1,4,0.667,1,15,8,3,13,91.3,+3.46%,1.37
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,magixx,2 : 3,1,0.762,0,14,9,5,14,68.9,-1.18%,1.02
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,sh1ro,1 : 5,2,0.714,0,12,5,4,17,63.3,-3.73%,0.71
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,zont1x,0 : 1,2,0.524,0,9,3,0,13,45.4,-3.56%,0.61
+PGL Major Singapore 2026,2026-12-04 11:00,Dust2,Spirit,tN1R,2 : 4,4,0.476,1,10,6,4,16,66.4,-7.86%,0.54
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,Wicadia,4 : 2,5,0.727,0,25,11,1,15,118.3,+2.42%,1.59
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,woxic,1 : 1,3,0.591,1,15,9,3,13,79.2,+5.36%,1.29
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,Jimpphat,3 : 2,2,0.727,0,15,11,6,13,84.9,+1.73%,1.21
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,XANTARES,3 : 1,5,0.636,0,14,9,5,16,68.8,+0.28%,1.00
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,Aurora,kyxsan,2 : 3,2,0.682,0,8,4,9,13,47.7,-0.52%,0.89
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,poiii,1 : 1,4,0.727,0,15,9,5,13,78.2,-3.13%,1.07
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,device,2 : 4,5,0.591,0,12,6,11,15,76.7,+1.97%,1.04
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,rain,2 : 3,2,0.545,1,12,5,4,16,66.3,+0.26%,0.99
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,Gizmy,2 : 3,4,0.727,0,17,11,5,17,78.8,-4.59%,0.99
+PGL Major Singapore 2026,2026-12-04 13:00,Dust2,100 Thieves,sirah,2 : 2,5,0.591,0,14,9,3,16,56.0,-3.78%,0.81
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,Jimpphat,3 : 1,6,0.833,0,23,14,5,11,94.5,+6.67%,1.79
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,Wicadia,1 : 1,5,0.667,0,20,7,0,14,74.5,-0.48%,1.15
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,kyxsan,3 : 2,2,0.708,1,13,6,6,16,62.5,+0.99%,1.09
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,woxic,4 : 2,2,0.750,0,15,9,6,15,66.9,-0.44%,1.08
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,Aurora,XANTARES,3 : 4,3,0.750,0,13,10,3,17,66.2,-2.76%,0.82
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,device,3 : 0,4,0.708,0,17,5,2,13,70.0,+3.54%,1.23
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,rain,1 : 5,4,0.792,0,14,7,7,16,64.9,+1.32%,1.06
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,poiii,1 : 1,3,0.750,0,14,7,5,16,64.8,-0.14%,0.97
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,sirah,1 : 4,3,0.583,0,16,7,4,20,80.3,-6.17%,0.85
+PGL Major Singapore 2026,2026-12-04 13:00,Nuke,100 Thieves,Gizmy,4 : 4,2,0.625,0,12,8,6,19,48.1,-2.54%,0.71
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,molodoy,6 : 0,4,0.895,0,18,5,3,9,95.4,+5.69%,1.64
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,YEKINDAR,2 : 3,4,0.895,0,17,10,5,10,84.8,+5.14%,1.63
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,FalleN,0 : 3,1,0.895,0,9,6,12,13,78.3,+0.36%,1.12
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,yuurih,0 : 0,2,0.789,0,10,6,4,7,51.2,+1.55%,1.11
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,FURIA,KSCERATO,2 : 3,3,0.684,0,12,7,0,9,52.0,+0.07%,1.07
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,fame,2 : 2,4,0.526,1,15,11,3,15,83.1,+2.13%,1.24
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,ArtFr0st,1 : 2,2,0.737,0,9,4,1,10,51.8,+2.05%,0.94
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,Ax1Le,2 : 1,4,0.684,0,9,3,2,11,48.8,-2.28%,0.82
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,nafany,2 : 1,1,0.684,0,9,6,2,12,59.7,-6.02%,0.64
+PGL Major Singapore 2026,2026-12-04 14:20,Dust2,1win,BELCHONOKK,2 : 4,0,0.421,0,5,4,3,18,41.2,-8.70%,0.32
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,molodoy,1 : 1,6,0.857,0,21,5,1,6,153.2,+7.26%,2.11
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,KSCERATO,1 : 1,3,1.000,0,10,2,5,3,73.5,+9.32%,1.77
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,YEKINDAR,4 : 1,6,0.857,0,16,11,3,8,117.7,+4.21%,1.76
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,yuurih,1 : 0,2,1.000,1,9,5,2,3,52.0,+8.24%,1.57
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,FURIA,FalleN,4 : 0,3,0.857,1,11,4,4,7,79.5,+3.73%,1.33
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,fame,1 : 2,1,0.571,0,9,7,1,13,51.1,-2.76%,0.82
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,BELCHONOKK,2 : 3,2,0.429,0,7,4,2,14,63.3,-2.39%,0.71
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,nafany,0 : 3,1,0.571,0,5,4,3,14,58.6,-10.28%,0.57
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,ArtFr0st,0 : 1,1,0.357,0,4,0,3,12,37.8,-6.09%,0.44
+PGL Major Singapore 2026,2026-12-04 14:20,Cache,1win,Ax1Le,0 : 2,0,0.214,0,2,1,0,14,27.1,-11.25%,0.22
